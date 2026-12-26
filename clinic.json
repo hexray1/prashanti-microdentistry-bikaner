@@ -1,0 +1,222 @@
+{
+ "slug": "prashanti-microdentistry-bikaner",
+ "name": "Prashanti Microdentistry",
+ "short_name": "Prashanti Microdentistry",
+ "brand_mark": "P",
+ "tagline": "Microscopic Dentistry · Tulsi Circle, Bikaner",
+ "city": "Bikaner",
+ "area": "Shardul Colony, Tulsi Circle",
+ "state": "Rajasthan",
+ "pincode": "334001",
+ "address": "Tulsi Circle, Shardul Colony, Bikaner, Rajasthan 334001",
+ "landmark": "At Tulsi Circle, Shardul Colony.",
+ "phone_display": "097723 65115",
+ "phone_tel": "+919772365115",
+ "whatsapp": null,
+ "email": null,
+ "rating": 4.9,
+ "review_count": 481,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Prashanti+Microdentistry+Bikaner",
+ "maps_embed": null,
+ "site_url": "https://prashanti-microdentistry-bikaner.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Friday",
+   "time": "10:00 AM – 2:00 PM, 5:00 – 8:00 PM"
+  },
+  {
+   "days": "Saturday",
+   "time": "9:00 AM – 2:00 PM, 5:00 – 8:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "10:00 AM – 2:00 PM"
+  }
+ ],
+ "hours_summary": "Mon–Fri 10 AM–2 PM & 5–8 PM · Sat 9 AM–2 PM & 5–8 PM · Sun 10 AM–2 PM",
+ "open_hours": {
+  "0": [
+   [
+    10,
+    14
+   ]
+  ],
+  "1": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "2": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "3": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "4": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "5": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "6": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    20
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Dhrupad Mathur",
+  "role": "Microscopic Dentistry Specialist",
+  "qualifications": null,
+  "bio": [
+   "Dr. Dhrupad Mathur leads Prashanti Microdentistry at Tulsi Circle, Bikaner — a practice built around the dental operating microscope. Public listings credit him with over 15 years of experience and more than 4,000 treated patients.",
+   "His speciality is microscopic root canal therapy: magnification lets him see fine canals, cracks and hidden anatomy that the naked eye misses, so treatment is more precise and often completed in a single sitting. Patients travel to Bikaner from across India and abroad for this microscope-led care."
+  ],
+  "focus": [
+   "Microscopic Root Canal Therapy",
+   "Dental Implants",
+   "Crowns & Bridges",
+   "Tooth-Coloured Restorations"
+  ]
+ },
+ "languages": [
+  "Hindi",
+  "English"
+ ],
+ "services_listed": [
+  "root-canal",
+  "dental-implants",
+  "crowns-bridges",
+  "cosmetic-smile-design"
+ ],
+ "facilities": [
+  "Dental operating microscope",
+  "Single-sitting microscopic root canal therapy"
+ ],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#6d3bbf",
+  "accent_d": "#552c99",
+  "accent_soft": "#efe8fb",
+  "ink": "#1d1033",
+  "ink_2": "#2c1a4d",
+  "glow": "rgba(109,59,191,.22)"
+ },
+ "reviews": [],
+ "faqs": [
+  [
+   "What is microscopic dentistry?",
+   "Treatment is performed under a dental operating microscope, which magnifies the tooth many times over. Dr. Mathur can see fine canals and cracks clearly, making root canal therapy more precise and predictable."
+  ],
+  [
+   "Where is Prashanti Microdentistry in Bikaner?",
+   "Tulsi Circle, Shardul Colony, Bikaner, Rajasthan 334001. Tap Get Directions or call 097723 65115."
+  ],
+  [
+   "Can root canal treatment be done in one sitting?",
+   "Often, yes — microscopic technique allows many root canals to be completed in a single visit, depending on infection and tooth condition. The doctor will confirm after examination and X-ray."
+  ],
+  [
+   "What are the clinic timings?",
+   "Monday–Friday 10 AM–2 PM and 5–8 PM, Saturday 9 AM–2 PM and 5–8 PM, Sunday 10 AM–2 PM. Call ahead on holidays."
+  ],
+  [
+   "Who is the doctor at Prashanti Microdentistry?",
+   "Dr. Dhrupad Mathur, with over 15 years of experience recorded on public listings, specialising in microscopic root canal therapy, implants and crowns."
+  ]
+ ],
+ "copy": {
+  "hero_lines": [
+   "Microscope-precision dentistry",
+   "in the heart of *Bikaner*"
+  ],
+  "hero_sub": "Prashanti Microdentistry at Tulsi Circle treats root canals under a dental operating microscope — seeing what the naked eye cannot, for painless, precise, often single-sitting treatment.",
+  "why_intro": "Why patients travel to Bikaner for Dr. Mathur's microscope-led dentistry.",
+  "why_points": [
+   [
+    "Operating microscope",
+    "Magnification reveals hidden canals, cracks and fine anatomy — the difference between a root canal that lasts and one that fails."
+   ],
+   [
+    "Single-sitting RCT",
+    "Microscopic technique completes many root canals in one painless visit, saving you repeat trips."
+   ],
+   [
+    "15+ years, 4,000+ patients",
+    "Public listings credit Dr. Dhrupad Mathur with over 15 years of experience and thousands of treated patients."
+   ],
+   [
+    "Patients travel far",
+    "Testimonials include patients coming from across India and abroad specifically for microscopic treatment in Bikaner."
+   ]
+  ],
+  "about_intro": "Bikaner's microscope-first dental practice, where precision is the treatment philosophy.",
+  "about_paras": [
+   "Prashanti Microdentistry, at Tulsi Circle in Shardul Colony, Bikaner, is built around one idea: dentistry done under magnification is dentistry done right. Dr. Dhrupad Mathur performs root canal therapy and restorative work under a dental operating microscope, so canals are cleaned completely, cracks are caught early, and healthy tooth structure is preserved.",
+   "With over 15 years of experience and more than 4,000 patients treated, the clinic also provides implants, crowns and bridges, and tooth-coloured restorations. Its 4.9 Google rating across 481 reviews and patients travelling from other cities and countries reflect a simple promise — painless, precise, world-class care in Bikaner. Call 097723 65115 to book."
+  ],
+  "doctor_intro": "Dr. Dhrupad Mathur is known for calm, gentle microscopic treatment — and root canals finished in one sitting.",
+  "journey_intro": "Magnified diagnosis, precise treatment, and aftercare explained at every step.",
+  "reviews_intro": "Rated 4.9 across 481 Google reviews, with patients praising painless single-sitting root canals.",
+  "location_note": "Tulsi Circle, Shardul Colony, Bikaner — call 097723 65115 for appointments and directions.",
+  "footer_about": "Prashanti Microdentistry, Bikaner — microscopic root canal therapy, implants and crowns by Dr. Dhrupad Mathur.",
+  "cta_title": "A root canal that is precise and painless?",
+  "cta_sub": "Call Prashanti Microdentistry, Tulsi Circle Bikaner, to book your microscopic consultation.",
+  "seo_title": "Prashanti Microdentistry, Bikaner — Microscopic Root Canal, Implants & Crowns",
+  "seo_desc": "Prashanti Microdentistry at Tulsi Circle, Bikaner. Dr. Dhrupad Mathur, microscopic root canal therapy, implants, crowns. 4.9 rated (481 Google reviews). Call 097723 65115."
+ },
+ "images": {
+  "hero": "4269362.jpg",
+  "about": "4269370.jpg",
+  "doctor": "4269692.jpg",
+  "gallery": [
+   "4269693.jpg",
+   "4687905.jpg",
+   "4928703.jpg",
+   "6502306.jpg",
+   "6627562.jpg",
+   "6627574.jpg",
+   "6809634.jpg",
+   "6809650.jpg"
+  ]
+ }
+}
